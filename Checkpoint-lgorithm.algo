@@ -1,0 +1,38 @@
+Go 
+
+Algorithme LirePhrase
+
+Variables 
+ cr : caractère 
+ Longeur,nmots,nvoyelles : int 
+
+ Début 
+
+ Longeur:=0 
+ nmots:=0
+ nvoyelles:=0
+
+ Lire(c)
+TantQue cr <> '.' Faire 
+
+   Longeur := Longeur + 1
+
+    Si cr:= ' ' Alors 
+     nmots:nmots+1 
+    FinSi 
+    Si c := 'a' Ou c := 'e' Ou c := 'i' Ou c := 'o' Ou c := 'u' Ou c := 'y'
+           Ou c := 'A' Ou c := 'E' Ou c := 'I' Ou c := 'O' Ou c := 'U' Ou c := 'Y' Alors
+
+        nvoyelles := nvoyelles +1
+    FinSi    
+
+     Lire(c)
+FinTanQue     
+
+longueur := longueur + 1   // 
+
+    Ecrire("Longueur = ", longueur)
+    Ecrire("Nombre de mots = ", mots)
+    Ecrire("Nombre de voyelles = ", voyelles)
+
+Fin
